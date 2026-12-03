@@ -48,7 +48,7 @@ Whether your goal is **muscle gain**, **weight loss**, or **general fitness**, F
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Omupadhyay07/FitGuide.git
+git clone https://github.com/omcode07/FitGuide.git
 cd FitGuide
 ```
 
@@ -116,8 +116,8 @@ Fitness progress is not just about one workout or one number. It is about buildi
 **Om Upadhyay**  
 CSE student at Bennett University, learning Python and exploring the world of software development. FitGuide is one of my projects as I build practical programming skills through hands-on work.
 
-- GitHub: [@Omupadhyay07](https://github.com/Omupadhyay07)
-- Project: [FitGuide](https://github.com/Omupadhyay07/FitGuide)
+- GitHub: [@omcode07](https://github.com/omcode07)
+- Project: [FitGuide](https://github.com/omcode07/FitGuide)
 
 ---
 
