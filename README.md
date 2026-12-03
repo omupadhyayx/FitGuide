@@ -111,6 +111,16 @@ Fitness progress is not just about one workout or one number. It is about buildi
 
 ---
 
+## 👨‍💻 About the Creator
+
+**Om Upadhyay**  
+CSE student at Bennett University, learning Python and exploring the world of software development. FitGuide is one of my projects as I build practical programming skills through hands-on work.
+
+- GitHub: [@Omupadhyay07](https://github.com/Omupadhyay07)
+- Project: [FitGuide](https://github.com/Omupadhyay07/FitGuide)
+
+---
+
 <div align="center">
 
 Made with ❤️ and Python
